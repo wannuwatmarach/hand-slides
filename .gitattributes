@@ -1,0 +1,7 @@
+* text=auto
+*.bat text eol=crlf
+*.task binary
+*.onnx binary
+*.joblib binary
+*.npy binary
+*.png binary

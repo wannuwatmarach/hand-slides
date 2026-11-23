@@ -1,0 +1,14 @@
+{
+  // Terminal > Run Task... > "ติดตั้งครั้งแรก"
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ติดตั้งครั้งแรก (สร้าง .venv + ติดตั้ง library)",
+      "type": "shell",
+      "windows": { "command": "py -3 -m venv .venv; .venv\\Scripts\\python.exe -m pip install -r requirements.txt" },
+      "osx": { "command": "python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt" },
+      "linux": { "command": "python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt" },
+      "problemMatcher": []
+    }
+  ]
+}

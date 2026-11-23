@@ -1,0 +1,11 @@
+mediapipe
+opencv-python
+numpy
+pymupdf
+pandas
+scikit-learn
+matplotlib
+joblib
+customtkinter
+pymongo
+pywin32; sys_platform == "win32"

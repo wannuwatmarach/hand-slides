@@ -1,0 +1,10 @@
+# Python environment (each computer makes its own with 1_install.bat)
+.venv/
+__pycache__/
+*.pyc
+
+# exported PDFs with drawings, temp files
+*_notes_*.pdf
+*.tmp
+.DS_Store
+Thumbs.db

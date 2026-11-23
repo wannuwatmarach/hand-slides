@@ -1,0 +1,56 @@
+{
+  // กด F5 หรือไปที่แถบ Run and Debug (Ctrl+Shift+D) แล้วเลือกจากรายการ
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. Hand Slides (หน้าเมนู)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/launcher.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2. เปิดสไลด์ (เลือกไฟล์)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/app.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "3. เก็บข้อมูลท่ามือ (collect)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/collect.py",
+      "args": ["--person", "${input:person}"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "4. เทรนโมเดล (train)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/train.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "5. เปิดสไลด์แบบใช้กฎ (ไม่ใช้โมเดล)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/app.py",
+      "args": ["--rules"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "person",
+      "type": "promptString",
+      "description": "ชื่อคนที่ทำท่ามือ",
+      "default": "member1"
+    }
+  ]
+}
